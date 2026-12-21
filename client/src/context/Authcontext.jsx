@@ -2,7 +2,7 @@
 import { createContext, useContext, useState } from "react";
 import { apiRequest } from "../services/api";
 
-const AuthContext = createContext(null);
+const Authcontext = createContext(null);
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(() => {
@@ -40,10 +40,10 @@ export const AuthProvider = ({ children }) => {
   };
 
   return (
-    <AuthContext.Provider value={{ user, login, register, logout }}>
+    <Authcontext.Provider value={{ user, login, register, logout }}>
       {children}
-    </AuthContext.Provider>
+    </Authcontext.Provider>
   );
 };
 
-export const useAuth = () => useContext(AuthContext);
+export const useAuth = () => useContext(Authcontext);
