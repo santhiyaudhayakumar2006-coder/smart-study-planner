@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+dist-ssr/
+
+# Environment variables
+.env
+.env.*
+client/.env
+server/.env
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
