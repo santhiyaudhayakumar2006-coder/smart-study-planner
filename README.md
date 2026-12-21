@@ -1,125 +1,123 @@
-# Smart Study Planner – MERN Stack
+# Smart Study Planner
 
-## 1. Project Overview
+A Full-Stack MERN Application for Smart Study Management
 
-Smart Study Planner is a full-stack web application developed using the MERN Stack. It helps students organize their study schedules, manage study sessions, track daily progress, and monitor reminders.
+## 🚀 Live Demo
 
-This project was developed as part of the HCL GUVI MERN Stack Mini Project.
+**Live Website:** https://smart-study-planner-m13y.vercel.app
 
-## 2. Project Objectives
+**GitHub Repository:** https://github.com/santhiyaudhayakumar2006-coder/smart-study-planner
 
-- Help students organize their study schedules.
-- Manage study sessions efficiently.
-- Track daily study progress.
-- Monitor study reminders.
-- Maintain individual student accounts securely.
+---
 
-## 3. Features
+## 📌 1. Project Overview
 
-- Student Registration and Login
-- Secure authentication using JWT
-- Password hashing using bcryptjs
-- Add, Edit and Delete Study Sessions
-- View individual student study sessions
-- Mark sessions as Completed or Pending
-- Study date and reminder time management
-- Due Now and Overdue reminder labels
-- Daily study progress summary
-- Protected routes and user-specific data access
+Smart Study Planner is a full-stack web application developed using the MERN Stack. It is designed to help students plan their studies, organize study schedules, manage study sessions, track daily progress, and stay consistent with their learning goals.
 
-## 4. Technology Stack
+The application provides a user-friendly interface that makes study management simple, organized, and efficient.
 
-### Frontend
-- React.js
-- HTML5
-- CSS3
-- JavaScript
-- Vite
-- React Router DOM
+This project was developed as part of the **HCL GUVI MERN Stack Mini Project**.
 
-### Backend
-- Node.js
-- Express.js
-- MongoDB Atlas
-- Mongoose
-- JWT
-- bcryptjs
+## 🎯 2. Project Objectives
 
-### Development Tools
-- Visual Studio Code
-- Postman
-- Git and GitHub
+- To help students organize their daily study schedules.
+- To manage study sessions efficiently.
+- To monitor study progress and productivity.
+- To provide a simple and user-friendly platform.
+- To improve time management and learning consistency.
 
-## 5. Project Folder Structure
+## ✨ 3. Key Features
+
+- **User Authentication:** Secure user registration and login.
+- **Study Schedule Management:** Organize and manage study plans.
+- **Study Session Management:** Create and manage study sessions.
+- **Progress Tracking:** Monitor learning activities and progress.
+- **Dashboard:** View study-related information in one place.
+- **Responsive Interface:** Access the application through different screen sizes.
+
+## 🛠️ 4. Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Vite | Frontend build tool |
+| CSS | Styling and responsive design |
+| JavaScript | Application functionality |
+| Node.js | Backend runtime |
+| Express.js | Backend API development |
+| MongoDB Atlas | Database |
+| Mongoose | Database management |
+| JWT | Authentication |
+| Git & GitHub | Version control and source code management |
+| Vercel | Frontend deployment |
+| Render | Backend deployment |
+
+## 📁 5. Project Structure
 
 ```text
-Smart Study Planner/
-│
-├── README.md
+Smart-Study-Planner/
 │
 ├── client/
+│   ├── public/
 │   ├── src/
-│   │   ├── pages/
-│   │   │   ├── Login.jsx
-│   │   │   ├── Register.jsx
-│   │   │   ├── Dashboard.jsx
-│   │   │   └── SessionForm.jsx
 │   │   ├── components/
 │   │   ├── context/
-│   │   ├── services/
-│   │   ├── styles/
+│   │   │   └── Authcontext.jsx
+│   │   ├── pages/
+│   │   │   └── sessionform.jsx
 │   │   ├── App.jsx
 │   │   └── main.jsx
-│   ├── .env
+│   ├── package.json
+│   └── .env
+│
+├── server/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── server.js
 │   └── package.json
 │
-└── server/
-    ├── controllers/
-    ├── middleware/
-    ├── models/
-    ├── routes/
-    ├── server.js
-    ├── .env
-    └── package.json
+├── .gitignore
+└── README.md
 ```
 
-## 6. Installation and Setup
+## ⚙️ 6. Installation and Setup
 
-### Step 1: Clone Repository
+Follow these steps to run the project locally.
+
+### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/santhiyaudhayakumar2006-coder/smart-study-planner.git
 ```
 
-### Step 2: Backend Setup
+### Step 2: Navigate to the Project Folder
+
+```bash
+cd smart-study-planner
+```
+
+### Step 3: Install Backend Dependencies
 
 ```bash
 cd server
 npm install
-npm run dev
 ```
 
-### Step 3: Frontend Setup
+### Step 4: Install Frontend Dependencies
 
 Open another terminal:
 
 ```bash
 cd client
 npm install
-npm run dev
 ```
 
-## 7. Environment Variables
+## 🔐 7. Environment Variables
 
-Create `.env` files in the client and server folders.
-
-### Client .env
-
-```env
-VITE_API_URL=http://localhost:5000/api
-```
-
-### Server .env
+Create a `.env` file inside the `server` folder and configure the required backend environment variables:
 
 ```env
 PORT=5000
@@ -127,48 +125,78 @@ MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
 
-Never upload actual passwords, MongoDB credentials, JWT secrets or `.env` files to GitHub.
+Create a `.env` file inside the `client` folder:
 
-## 8. API Endpoints
+```env
+VITE_API_URL=http://localhost:5000/api
+```
 
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | /api/auth/register | Register user |
-| POST | /api/auth/login | Login user |
-| GET | /api/study | Get study sessions |
-| POST | /api/study | Create session |
-| PUT | /api/study/:id | Update session |
-| DELETE | /api/study/:id | Delete session |
+**Note:** Replace the placeholder values with your own configuration. Never upload secret keys or database credentials to GitHub.
 
-## 9. Testing
+## ▶️ 8. Running the Application
 
-Backend APIs were tested using Postman.
+### Start the Backend
 
-Frontend testing includes:
+Open a terminal:
 
-- Registration and Login
-- Dashboard access
-- Creating study sessions
-- Editing study sessions
-- Deleting study sessions
-- Marking sessions Completed and Pending
-- Checking Due Now reminder label
-- Verifying study progress summary
+```bash
+cd server
+npm run dev
+```
 
-## 10. Project Objective
+### Start the Frontend
 
-The main objective is to help students develop effective study habits through organized scheduling, reminder tracking, and daily progress monitoring.
+Open another terminal:
 
-## 11. Future Enhancements
+```bash
+cd client
+npm run dev
+```
 
-- Weekly and monthly study reports
-- Improved progress analytics
-- Enhanced study planning features
+Open the local development URL displayed in the frontend terminal, usually:
 
-## 12. Conclusion
+```text
+http://localhost:5173
+```
 
-The Smart Study Planner successfully demonstrates a full-stack web application using the MERN Stack. It provides students with an organized platform to manage study sessions, track completion status, and monitor their daily study activities.
+## 🌐 9. Deployment
 
-## 13. Author
+The application is deployed using the following platforms:
 
-Developed as part of the HCL GUVI MERN Stack Mini Project.
+- **Frontend:** Vercel
+- **Backend:** Render
+- **Database:** MongoDB Atlas
+
+The deployed frontend communicates with the backend through the configured API URL.
+
+## 🔮 10. Future Enhancements
+
+- Smart study recommendations.
+- Advanced progress analytics.
+- Calendar-based study planning.
+- Improved reminder functionality.
+- Additional dashboard insights.
+
+## 🎓 11. Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Developing a full-stack web application using the MERN Stack.
+- Building responsive user interfaces with React.
+- Creating backend APIs using Node.js and Express.js.
+- Connecting applications with MongoDB Atlas.
+- Implementing user authentication.
+- Managing source code using Git and GitHub.
+- Deploying frontend and backend applications.
+
+## 🏁 12. Conclusion
+
+Smart Study Planner provides a simple and effective solution for students to organize their study activities and monitor their learning progress. Developing this application helped me strengthen my full-stack development skills and gain practical experience in building and deploying a real-world web application.
+
+## 👩‍💻 Author
+
+**Developed as part of the HCL GUVI MERN Stack Mini Project.**
+
+**Project:** Smart Study Planner  
+**Repository:** https://github.com/santhiyaudhayakumar2006-coder/smart-study-planner  
+**Live Application:** https://smart-study-planner-m13y.vercel.app
